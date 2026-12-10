@@ -1,5 +1,7 @@
 # Hi, I'm Yusong
 
+English · [简体中文](https://github.com/yusongcao2004/yusongcao2004/blob/main/README.zh-CN.md) · [Deutsch](https://github.com/yusongcao2004/yusongcao2004/blob/main/README.de.md)
+
 I study electrical engineering and information technology at TUM. Most of what I build is around LLM agents: getting several models to work on one task, checking what an agent actually did, and keeping a person in charge of anything that leaves the machine.
 
 ## Agent security
