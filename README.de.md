@@ -4,6 +4,14 @@
 
 Ich studiere Elektrotechnik und Informationstechnik an der TUM. Das meiste, was ich baue, dreht sich um LLM-Agenten: mehrere Modelle an einer Aufgabe arbeiten lassen, nachprüfen, was ein Agent tatsächlich getan hat, und dafür sorgen, dass ein Mensch über alles entscheidet, was den Rechner verlässt.
 
+## Messen statt raten
+
+- **[frametime-check](https://github.com/yusongcao2004/frametime-check)** vergleicht Frametime-Aufzeichnungen wiederholter Spiele-Benchmarks und meldet „langsamer“ nur, wenn der Unterschied größer ist als die Streuung zwischen den Läufen. Dabei sind eine selbst aufgenommene Messung und ein kleiner MCP-Server mit reinem Lesezugriff.
+
+## Agenten-Werkzeuge mit menschlicher Freigabe
+
+- **[Storage Steward](https://github.com/yusongcao2004/storage-steward)** ist ein Datei-Organizer für macOS mit lokalem Dashboard. Ein Agent schlägt Dateioperationen vor und führt freigegebene Pläne über neun MCP-Werkzeuge aus. Keines dieser Werkzeuge kann einen Plan freigeben oder Originale löschen; jede Kopie wird zurückgelesen und per SHA-256 geprüft.
+
 ## Sicherheit von Agenten
 
 - **[prompt-injection-demo](https://github.com/yusongcao2004/prompt-injection-demo)** ist ein reproduzierbarer Fall von indirekter Prompt Injection. Ein manipuliertes Lieferantendokument versucht, einen Agenten mit Werkzeugzugriff dazu zu bringen, ein hinterlegtes Canary-Geheimnis preiszugeben und das zu verschweigen. Eingaben, Ausgaben und Hashwerte liegen im Repository. Es ist ein einzelnes Szenario mit einer Agentenkonfiguration, kein Benchmark.

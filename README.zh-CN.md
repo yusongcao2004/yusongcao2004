@@ -4,6 +4,14 @@
 
 我在慕尼黑工业大学（TUM）读电气工程与信息技术。我做的东西大多围绕大模型 Agent：让几个模型一起完成一件事，核对 Agent 实际做了什么，以及凡是要离开本机的动作都由人来决定。
 
+## 先测量，再下结论
+
+- **[frametime-check](https://github.com/yusongcao2004/frametime-check)** 比较游戏基准测试重复跑出来的帧时间记录，只有差别大于每遍之间的波动时才说「变慢」。附有我自己录的一份数据和一个只读的小型 MCP 服务。
+
+## 让 Agent 动手、由人批准的工具
+
+- **[Storage Steward（存储管家）](https://github.com/yusongcao2004/storage-steward)** 是一个带本地面板的 macOS 文件整理工具。Agent 通过 9 个 MCP 工具提出整理方案、执行已批准的方案；这些工具都不能批准方案，也不能删除原件；每份副本都会读回并用 SHA-256 校验。
+
 ## Agent 安全
 
 - **[prompt-injection-demo](https://github.com/yusongcao2004/prompt-injection-demo)** 是一个可以复现的间接提示注入案例。一份被动过手脚的供应商文件，试图让会调用工具的 Agent 泄露事先埋好的标记字符串，并且隐瞒这件事。输入、输出和哈希值都在仓库里。它只有一个场景、一种 Agent 配置，不是基准测试。

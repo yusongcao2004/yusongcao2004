@@ -4,6 +4,14 @@ English · [简体中文](https://github.com/yusongcao2004/yusongcao2004/blob/ma
 
 I study electrical engineering and information technology at TUM. Most of what I build is around LLM agents: getting several models to work on one task, checking what an agent actually did, and keeping a person in charge of anything that leaves the machine.
 
+## Measuring instead of guessing
+
+- **[frametime-check](https://github.com/yusongcao2004/frametime-check)** compares frame-time captures of repeated game benchmark runs and says "slower" only when the difference is larger than the spread between repeated runs. It comes with a capture I recorded myself and a small read-only MCP server.
+
+## Agent tools with human approval
+
+- **[Storage Steward](https://github.com/yusongcao2004/storage-steward)** is a macOS file organiser with a local dashboard. An agent proposes file operations and carries out approved plans through nine MCP tools. None of these tools can approve a plan or delete originals, and every copy is read back and checked by SHA-256.
+
 ## Agent security
 
 - **[prompt-injection-demo](https://github.com/yusongcao2004/prompt-injection-demo)** is a reproducible indirect prompt-injection case. A poisoned supplier document tries to make a tool-using agent leak a planted canary and hide that it did. Inputs, outputs and hashes are in the repository. It is one scenario with one agent configuration, not a benchmark.
